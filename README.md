@@ -4,10 +4,12 @@ Alternative Gigabyte Plugin for [FanControl](https://github.com/Rem0o/FanControl
 
 ## Getting started
 
-# import all submodules
-# Run `prep.cmd`
-# Compile FanControl.AltGigaPlugin
-# Copy output of `.\fancontrol.altgigaplugin\FanControl.AltGigaPlugin\bin\Debug` to your `FanControl\Plugins` folder
+<ol>
+<li>import all submodules</li>
+<li>Run `prep.cmd`</li>
+<li>Compile FanControl.AltGigaPlugin</li>
+<li>Copy output of `.\fancontrol.altgigaplugin\FanControl.AltGigaPlugin\bin\Debug` to your `FanControl\Plugins` folder</li>
+</ol>
 
 `FanControl.exe` must run in 32-bit mode.  While in 32-bit mode some built-in plugins no longer function, such as `NvApiWrapper` and/or `Nvidia curve overide`.
 
