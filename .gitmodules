@@ -1,0 +1,6 @@
+[submodule "gigafan"]
+	path = gigafan
+	url = https://gitlab.com/fartwhif/gigafan.git
+[submodule "FanControl.Releases"]
+	path = FanControl.Releases
+	url = https://github.com/Rem0o/FanControl.Releases.git

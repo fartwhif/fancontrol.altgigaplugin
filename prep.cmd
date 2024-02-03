@@ -1,0 +1,1 @@
+powershell -command "Expand-Archive .\FanControl.Releases\FanControl.zip -DestinationPath .\FanControl.Interface"
